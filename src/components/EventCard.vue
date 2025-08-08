@@ -1,4 +1,4 @@
-<script setup lang="ts">
+  <script setup lang="ts">
 import { type Event } from '@/types'
 defineProps<{ event: Event }>()
 </script>
@@ -13,8 +13,5 @@ defineProps<{ event: Event }>()
 </template>
 
 <style scoped>
-.event-link {
-  text-decoration: none;
-  color: #2e3e50;
-}
+
 </style>

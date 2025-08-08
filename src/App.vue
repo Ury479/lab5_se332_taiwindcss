@@ -28,28 +28,5 @@ const { message } = storeToRefs(store)
 </template>
 
 <style>
-#layout {
-  margin-top: 2rem;
-}
-nav {
-  width: 100%;
-  font-size: 12px;
-  padding: 30px;
-}
-nav a {
-  display: inline-block;
-  padding: 0 1rem;
-  border-left: 1px solid var(--color-border);
-  font-weight: bold;
-}
-nav a:first-of-type {
-  border: 0;
-}
-nav a.router-link-exact-active {
-  color: #42b983;
-  }
-h2 {
-  font-size: 20px;
-}
 
 </style>

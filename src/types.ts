@@ -10,6 +10,14 @@ export interface Event {
   organizer: string
 }
 
+export interface Student {
+  id: number
+  name: string
+  surname: string
+  gpa: number
+  image: string
+}
+
 export interface MessageState {
   message: string
 }
