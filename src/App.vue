@@ -8,6 +8,7 @@ const { message } = storeToRefs(store)
 </script>
 
 <template>
+  <SpeedInsights/>
   <div id="layout" class="text-center font-sans text-gray-700 antialias">
     <header>
       <div id="flashMessage" v-if="message" class="animate-fade">
